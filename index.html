@@ -4908,8 +4908,8 @@ const WEEK_DATA_2026_12_04 = {
       {name:"LEATHER DIRECT (Pty) Ltd", qty:568},
       {name:"AFIKA PROMOTIONS", qty:470},
       {name:"JUST SOFAS", qty:322},
-      {name:"ALWAYS AROUND (PTY) LTD T/A BEESDAM", qty:303},
-      {name:"HUDSONS IN WATERFALL (PTY) LTD", qty:246}
+      {name:"BOLTON FOOTWEAR (PTY) LTD", qty:319},
+      {name:"ALWAYS AROUND (PTY) LTD T/A BEESDAM", qty:303}
     ],
     jhb: [
       {name:"INSPIRE RENTALS PTY LTD", qty:670},
@@ -5099,8 +5099,8 @@ const WEEK_DATA_2026_12_11 = {
       {name:"BIRTHMARK INTERIORS", qty:788},
       {name:"LEATHER DIRECT (Pty) Ltd", qty:720},
       {name:"ALWAYS AROUND (PTY) LTD T/A BEESDAM", qty:544},
-      {name:"AFIKA PROMOTIONS", qty:490},
-      {name:"ROWDY INTERNATIONAL (Pty) Ltd", qty:403}
+      {name:"BOLTON FOOTWEAR (PTY) LTD", qty:492},
+      {name:"AFIKA PROMOTIONS", qty:490}
     ],
     jhb: [
       {name:"INSPIRE RENTALS PTY LTD", qty:1397},
@@ -5389,6 +5389,193 @@ const WEEK_DATA_2026_12_15 = {
 
 
 
+const WEEK_DATA_2026_12_18 = {
+  header: {
+    bankBalance: "R1,830,206.63",
+    usdBalance: "$507,200.23",
+    reportDate: "18 Dec 2026"
+  },
+
+  cashflow: {
+    months: ["December 2026","January 2027","February 2027","March 2027"],
+    detail: {
+      "December 2026": {
+        opening: "R1,830,206.63",
+        inflows: [],
+        outflows: [ ["23 Salaries",401492.07], ["30 SARS VAT",430715.81] ],
+        available: "R997,998.75"
+      },
+      "January 2027": {
+        opening: "R997,998.75",
+        inflows: [ ["Spolden Inv", 2000000], ["Debtors", 6500000] ],
+        outflows: [ ["1 Debit Orders",135000], ["7 SARS PAYE",121880.56], ["15 Hannitan",5900000], ["24 Salaries",450000], ["31 Fusion Leather (Jan purchases)",1871625], ["31 SARS VAT",350000], ["31 Creditors",385000] ],
+        available: "R284,493.19"
+      },
+      "February 2027": {
+        opening: "R284,493.19",
+        inflows: [ ["Spolden Inv (balance of R6m deposit)", 4000000], ["Debtors", 8500000] ],
+        outflows: [ ["1 Debit Orders",135000], ["7 SARS PAYE",115000], ["15 Hannitan",7850000], ["24 Salaries",450000], ["28 SARS VAT",350000], ["28 SARS Provisional Tax",3200000], ["28 Creditors",385000] ],
+        available: "R299,493.19"
+      },
+      "March 2027": {
+        opening: "R299,493.19",
+        inflows: [ ["Debtors", 8500000] ],
+        outflows: [ ["1 Debit Orders",135000], ["7 SARS PAYE",120000], ["15 Hannitan",5146595], ["24 Salaries",450000], ["31 Fusion Leather (Feb purchases)",2608890], ["31 SARS VAT",350000], ["31 Creditors",385000] ],
+        available: "-R395,991.81"
+      }
+    }
+  },
+
+  salesMonths: {
+    order: ["Dec '26","Nov '26","Oct '26"],
+    data: {
+      "Dec '26": { weeks:[
+        {label:"Week 1", m2:11767.28, rand:3460592.97},
+        {label:"Week 2", m2:6854, rand:2182498},
+        {label:"Week 3", m2:6774, rand:2164524}
+      ]},
+      "Nov '26": { weeks:[
+        {label:"Week 1", m2:9459.79, rand:3036733.71},
+        {label:"Week 2", m2:8918.47, rand:2822574.28},
+        {label:"Week 3", m2:9381.75, rand:2947663.43},
+        {label:"Week 4", m2:8113, rand:2542022},
+        {label:"Week 5", m2:3647, rand:1303846}
+      ]},
+      "Oct '26": { weeks:[
+        {label:"Week 1", m2:2521, rand:838323},
+        {label:"Week 2", m2:8471, rand:2676554},
+        {label:"Week 3", m2:8853, rand:2885672.5},
+        {label:"Week 4", m2:8672, rand:2692481},
+        {label:"Week 5", m2:7314.72, rand:2212454}
+      ]}
+    }
+  },
+
+  yoy: {
+    "Dec '26": { weeks:[
+      {label:"Week 1", m2:11767.28, rand:3460592.97},{label:"Week 2", m2:6854, rand:2182498},
+      {label:"Week 3", m2:6774, rand:2164524},{label:"Week 4", m2:0, rand:0},{label:"Week 5", m2:0, rand:0}
+    ]},
+    "Dec '25": { weeks:[
+      {label:"Week 1", m2:8921.14, rand:2796929.65},{label:"Week 2", m2:7809.03, rand:2283959.74},
+      {label:"Week 3", m2:3983.53, rand:1144839.88},{label:"Week 4", m2:0, rand:0},{label:"Week 5", m2:0, rand:0}
+    ]},
+    "Dec '24": { weeks:[
+      {label:"Week 1", m2:6908, rand:2191939},{label:"Week 2", m2:8233, rand:2444554.57},
+      {label:"Week 3", m2:2190, rand:575488},{label:"Week 4", m2:0, rand:0},{label:"Week 5", m2:0, rand:0}
+    ]}
+  },
+
+  branchMonths: {
+    order: ["Aug '26","Sep '26","Oct '26","Nov '26","Dec '26"],
+    data: {
+      "Aug '26": {cpt:15669, jhb:8846, dbn:3165},
+      "Sep '26": {cpt:16748, jhb:10955, dbn:2552},
+      "Oct '26": {cpt:19992, jhb:12185, dbn:3655},
+      "Nov '26": {cpt:22930, jhb:12526, dbn:4064},
+      "Dec '26": {cpt:14286, jhb:5465, dbn:5643}
+    }
+  },
+
+  top5Period: "1\u201318 Dec 2026",
+  top5: {
+    cpt: [
+      {name:"BIRTHMARK INTERIORS", qty:1392},
+      {name:"LEATHER DIRECT (Pty) Ltd", qty:1103},
+      {name:"ROWDY INTERNATIONAL (Pty) Ltd", qty:813},
+      {name:"LEATHER MASTER", qty:617},
+      {name:"OU HOUT MEUBEL VERVAARDIGERS (PTY) LTD", qty:589}
+    ],
+    jhb: [
+      {name:"INSPIRE RENTALS PTY LTD", qty:1459},
+      {name:"INYATHI LOUNGE (PTY) LTD", qty:358},
+      {name:"BOOT & RALLY (PTY) (LTD)", qty:333},
+      {name:"WHATNOT NATURAL FABRICS CC", qty:246},
+      {name:"KNAP SAK (PTY) LTD", qty:206}
+    ],
+    dbn: [
+      {name:"LEATHER GALLERY", qty:3522},
+      {name:"FOAM DEPOT DURBAN", qty:260},
+      {name:"RGM FURNITURE MANUFACTURES", qty:160},
+      {name:"JAYS UPHOLSTERS", qty:93},
+      {name:"ILIFA DEVELOPMENTS (PTY) LTD", qty:85}
+    ]
+  },
+
+  salesRepMonths: {
+    months: ["Aug '26","Sep '26","Oct '26","Nov '26","Dec '26"],
+    branches: {
+      "Durban": {
+        total: [3165,2552,3655,4064,5643],
+        reps: { "Michelle": [1447,1497,2163,1903,1472], "Craig": [1495,535,817,1270,3772], "Jason": [223,520,675,891,399] }
+      },
+      "JHB": {
+        total: [8846,10955,12185,12526,5465],
+        reps: { "Branch": [654,1078,756,901,532], "Savanah": [4487,5409,5266,5612,2074], "Lize-Mari": [3226,4468,6163,6013,2859], "Jordan": [479,0,0,0,0] }
+      },
+      "CPT": {
+        total: [15669,16748,19992,22930,14286],
+        reps: { "Internal": [1070,1148,1532,1899,895], "Melani": [5690,6781,8303,8918,6039], "Bianca": [8909,8820,10158,12113,7352] }
+      }
+    },
+    other: {
+      "G Route": [902,966,1491,1308,571],
+      "PE": [661,577,610,633,361],
+      "Exports": [1104,122,377,1000,461],
+      "Namibia": [265,241,277,481,69]
+    }
+  },
+
+  debtorsAge: { current:4816672.74, d30:5313304.83, d60:777475.32, d90:70009.62, d120:214164.65, total:11191627.16, asAt:"18 Dec 2026" },
+  creditorsAge: { current:-364273.74, d30:911.54, d60:0, d90:0, d120:0, total:-363362.2, asAt:"18 Dec 2026" },
+
+  overdue: [
+{"name": "AMBI & CO t/a BLUEBERRY BLUSH", "code": "BLU004", "d120": 0, "d90": 10, "d60": 7487.13, "d30": 7192.22, "current": 15015.4, "total": 29704.75, "note": ""},
+{"name": "CATTLE & CO LEATHER", "code": "CAT007", "d120": 6154.74, "d90": 0, "d60": 0, "d30": 0, "current": 0, "total": 6154.74, "note": ""},
+{"name": "CORVARI FOOTWEAR CC", "code": "COR004", "d120": 347.72, "d90": 8149.49, "d60": 1518, "d30": 0, "current": 3652.29, "total": 13667.5, "note": ""},
+{"name": "COVERUP CONCEPTS", "code": "COV005", "d120": 10987.5, "d90": 0, "d60": 0, "d30": 0, "current": 0, "total": 10987.5, "note": ""},
+{"name": "JOY HOLDINGS 123 PTY", "code": "JOY001", "d120": 18565.68, "d90": 0, "d60": 22258.25, "d30": 0, "current": 0, "total": 40823.93, "note": ""},
+{"name": "MAVRICAN INTERNATIONAL (PTY) LTD", "code": "MAV002", "d120": 49582.55, "d90": 0, "d60": 0, "d30": 0, "current": 0, "total": 49582.55, "note": ""},
+{"name": "ROWDY INTERNATIONAL (Pty) Ltd", "code": "ROW002", "d120": 0.02, "d90": 0, "d60": 165350.22, "d30": 179935.85, "current": 285985.4, "total": 631271.49, "note": ""},
+{"name": "SA LEATHER COMPANY", "code": "SA002", "d120": 0, "d90": 8238.76, "d60": 0, "d30": 0, "current": 0, "total": 8238.76, "note": ""},
+{"name": "WAKEFIELD ENTERPRISES (PTY) LTD", "code": "SIG002", "d120": 10558.73, "d90": 15883.11, "d60": 25886.97, "d30": 20216.78, "current": 32436.61, "total": 104982.2, "note": ""},
+{"name": "SLYDO LEATHER WORKS", "code": "SLY001", "d120": 14108.46, "d90": 0, "d60": 0, "d30": 0, "current": 0, "total": 14108.46, "note": ""},
+{"name": "SOFA DIVINE", "code": "SOF010", "d120": 0, "d90": 14702.59, "d60": 20131.04, "d30": 10406.36, "current": 0, "total": 45239.99, "note": ""},
+{"name": "SOFA DIVINE - SHOWROOM", "code": "SOF022", "d120": 45352.98, "d90": 0, "d60": 0, "d30": 0, "current": 0, "total": 45352.98, "note": ""},
+{"name": "SPITFIRE FURNITURE", "code": "SPI006", "d120": 0, "d90": 5188.28, "d60": 0, "d30": 0, "current": 0, "total": 5188.28, "note": ""},
+{"name": "THEMBA LIZE HOLDINGS (PTY) LTD", "code": "THEM01", "d120": 15416.88, "d90": 0, "d60": 0, "d30": 0, "current": 0, "total": 15416.88, "note": ""},
+{"name": "TOPMAN LEATHERS", "code": "TOP009", "d120": 43089.39, "d90": 17837.39, "d60": 12713.85, "d30": 25296.45, "current": 25809.8, "total": 124746.88, "note": ""}
+  ],
+
+  creditors: [
+    {"name": "CEZ Investements", "d30": 0, "current": -57047.04, "total": -57047.04, "note": ""},
+    {"name": "CLOUD LOGISTICS", "d30": 0, "current": 8386.78, "total": 8386.78, "note": ""},
+    {"name": "COPYWRITE BUSINESS CENTRE CC T/A", "d30": 0, "current": 2161, "total": 2161, "note": ""},
+    {"name": "FREIGHTMORE", "d30": 0, "current": 24509.8, "total": 24509.8, "note": ""},
+    {"name": "HILDENE INVESTMENTS", "d30": 0, "current": 6541.17, "total": 6541.17, "note": ""},
+    {"name": "MINUANO", "d30": 0, "current": -333672.6, "total": -333672.6, "note": ""},
+    {"name": "SPECIALIZED DELIVERIES", "d30": 0, "current": 266.8, "total": 266.8, "note": ""},
+    {"name": "THE COURIER GUY", "d30": 0, "current": -18488.46, "total": -18488.46, "note": ""},
+    {"name": "TOSHIBA", "d30": 911.54, "current": 0, "total": 911.54, "note": ""},
+    {"name": "Technical Support Solutions", "d30": 0, "current": -1999, "total": -1999, "note": ""},
+    {"name": "Vandah's Packaging", "d30": 0, "current": 1153.43, "total": 1153.43, "note": ""},
+    {"name": "Rhenus Express", "d30": 0, "current": 3914.38, "total": 3914.38, "note": ""}
+  ],
+
+  notes: {
+    debtors: "",
+    creditors: "",
+    payments: ""
+  }
+};
+
+
+
+
+
+
+
+
 const WEEKS = [
   { key:"2026-07-17", label:"17 Jul 2026", data: WEEK_DATA_2026_07_17 },
   { key:"2026-07-24", label:"24 Jul 2026", data: WEEK_DATA_2026_07_24 },
@@ -5414,7 +5601,8 @@ const WEEKS = [
   { key:"2026-11-30", label:"30 Nov 2026", data: WEEK_DATA_2026_11_30 },
   { key:"2026-12-04", label:"4 Dec 2026", data: WEEK_DATA_2026_12_04 },
   { key:"2026-12-11", label:"11 Dec 2026", data: WEEK_DATA_2026_12_11 },
-  { key:"2026-12-15", label:"15 Dec 2026", data: WEEK_DATA_2026_12_15 }
+  { key:"2026-12-15", label:"15 Dec 2026", data: WEEK_DATA_2026_12_15 },
+  { key:"2026-12-18", label:"18 Dec 2026", data: WEEK_DATA_2026_12_18 }
 ];
 
 let currentWeekKey = WEEKS[WEEKS.length-1].key;
